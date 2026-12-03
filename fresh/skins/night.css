@@ -1,0 +1,15 @@
+:root{
+    color-scheme:dark;
+    --bg:hsl(205 22% 6%); --bg2:#0e1215; --panel:hsl(205 25% 9%); --raise:#18232a;
+    --line:rgba(255,255,255,.07); --line2:rgba(255,255,255,.15);
+    --ink:hsl(205 12% 90%); --ink2:#a3b0b8; --mute:#788790;
+    /* state hue: the one colour on the page; runner state swaps it */
+    --h:#F07A2E; --h-soft:rgba(240,122,46,.14); --h-glow:rgba(240,122,46,.36);
+    --good:#5FBF8A; --warn:#E0A526; --bad:#E4574B;
+    /* area identity for the brain (validated on #0A0A0B) */
+    --a-business:#4A8CF0; --a-clients:#D69E33; --a-career:#22B79A; --a-content:#A874F0; --a-youtube:#E85E8E; --a-personal:#8CC421; --a-system:#8A8882;
+    --apps:#7FA3CC; --routines:#D9A445;
+    --display:'JetBrains Mono',ui-monospace,Menlo,monospace;
+    --numeral:'Barlow Condensed',Impact,'Arial Narrow',sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  }

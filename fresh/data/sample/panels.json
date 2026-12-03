@@ -1,0 +1,124 @@
+{
+  "rendered": "2026-10-15T08:00:00Z",
+  "today": {
+    "date": "2026-09-29",
+    "plan": [],
+    "tracker": []
+  },
+  "pulse": {
+    "week_from": "2026-10-12",
+    "quotas": {
+      "projects": [
+        1,
+        2
+      ],
+      "reviews": [
+        2,
+        3
+      ]
+    },
+    "counters": {
+      "notes": 4,
+      "reviews": 2
+    },
+    "quotas_line": "Sample goals",
+    "last_row": {
+      "date": "2026-10-15",
+      "note": "Fictional weekly progress."
+    }
+  },
+  "actions": {
+    "overdue": [
+      {
+        "date": "2026-09-28",
+        "who": "Sample project",
+        "lane": "studio",
+        "action": "Review a draft",
+        "note": "Fictional item",
+        "age_days": 1
+      }
+    ],
+    "due": [],
+    "count_overdue": 1,
+    "count_due": 0,
+    "lanes": {
+      "studio": 1,
+      "learning": 0
+    }
+  },
+  "plans": {
+    "from": "2026-09-29",
+    "to": "2026-10-12",
+    "days": [
+      {
+        "date": "2026-10-16",
+        "items": [
+          {
+            "kind": "plan",
+            "text": "Review the project outline"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-17",
+        "items": [
+          {
+            "kind": "plan",
+            "text": "Organize reference notes"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-18",
+        "items": [
+          {
+            "kind": "plan",
+            "text": "Prepare a working draft"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-19",
+        "items": [
+          {
+            "kind": "plan",
+            "text": "Check the open questions"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-20",
+        "items": [
+          {
+            "kind": "plan",
+            "text": "Review the weekly plan"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-21",
+        "items": [
+          {
+            "kind": "plan",
+            "text": "Collect feedback"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-22",
+        "items": [
+          {
+            "kind": "plan",
+            "text": "Choose the next step"
+          }
+        ]
+      }
+    ]
+  },
+  "mail": {
+    "mail": "not connected",
+    "calendar": "not connected",
+    "scanned": "",
+    "status": "none"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "gate_start": "2026-09-01",
+  "gate_end": "2026-11-30",
+  "review": "2026-11-30",
+  "target": "Sample goal",
+  "clocks": [
+    [
+      "Local",
+      "UTC"
+    ],
+    [
+      "London",
+      "Europe/London"
+    ]
+  ],
+  "focus": {
+    "updated": "2026-10-15",
+    "primary": "Prepare a project outline",
+    "start": "2026-10-15",
+    "duration": "30 min",
+    "summary": "Explore the dashboard with fictional files.",
+    "waiting": "Waiting for feedback on the fictional project brief.",
+    "next": "Collect the useful notes. Draft an outline and choose the next review.",
+    "secondary": "Try all six views and search.",
+    "completed": [
+      "Sample package prepared"
+    ],
+    "views": "Sample data",
+    "review": "2026-11-30",
+    "note": "Sample status. No external service is connected.",
+    "progress_label": "Sample ready",
+    "progress_detail": "Local files only.",
+    "prep_heading": "Next preparation session",
+    "wait_heading": "Waiting for an update",
+    "created": "2026-09-29"
+  }
+}
