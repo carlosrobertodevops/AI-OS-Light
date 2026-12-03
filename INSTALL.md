@@ -1,6 +1,6 @@
 # AI OS Light · 1.1.2-preview.4
 
-Give the downloaded ZIP to your local Codex or Claude Code session and paste this:
+Give the downloaded ZIP to your local Claude Code session and paste this:
 
 > Set up AI OS Light from this ZIP. Follow INSTALL.md, back up my current dashboard automatically, and show me how to switch back.
 
